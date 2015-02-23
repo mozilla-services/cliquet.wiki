@@ -6,8 +6,8 @@ projects:
 * ReadingList, an API built with Cliquet storing records on Cloud Storage
 
 
-Cliquet
-=======
+Cliquet (base Cornice app)
+==========================
 
 Cliquet [1] is a Python implementation of the protocol [2] we drafted for
 Cloud Services APIs.
@@ -42,6 +42,24 @@ deployment. They are all documented-based.
 
 [1] https://github.com/mozilla-services/cliquet
 [2] https://github.com/mozilla-services/protocol
+
+```
+                                                                      
+                                                       +----------+   
+                                                       |PostgreSQL|   
+                                 +--------------+      +----------+   
+                                 |              |      |Box.net.. |   
+                                 |   Storage    +----> +----------+   
+    +------------------+         |              |      |Dropbox.. |   
+    |                  +-------> +--------------+      +----------+   
+    |                  |                                              
+    |    Cliquet app   |         +--------------+                     
+    |                  +-------> |              |      +----------+   
+    |                  |         |   Session    +----> |Redis     |   
+    +------------------+         |              |      +----------+   
+                                 +--------------+                     
+
+```
 
 
 Cloud Storage
