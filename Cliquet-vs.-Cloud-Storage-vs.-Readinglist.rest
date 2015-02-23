@@ -6,8 +6,8 @@ projects:
 * ReadingList, an API built with Cliquet storing records on Cloud Storage
 
 
-Cliquet (lib)
-=============
+Cliquet
+=======
 
 Cliquet [1] is a Python implementation of the protocol [2] we drafted for
 Cloud Services APIs.
