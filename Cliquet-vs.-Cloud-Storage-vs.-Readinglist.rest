@@ -36,6 +36,9 @@ deployment. They are all documented-based.
 * Redis
 * PostgreSQL
 * Cloud-Storage (*via HTTP, see below*)
+* ...box.net
+* ...dropbox (*see below*)
+
 
 [1] https://github.com/mozilla-services/cliquet
 [2] https://github.com/mozilla-services/protocol
