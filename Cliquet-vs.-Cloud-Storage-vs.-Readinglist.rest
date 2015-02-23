@@ -266,3 +266,5 @@ choice.
 This service behaves as a proxy in front of several online services
 (*Cloud Storage, Box.net, Dropbox*). It stores the user preferences, along
 with an encrypted version of OAuth tokens.
+
+.. image :: http://img.933k.org/images/img2015021.jpg
